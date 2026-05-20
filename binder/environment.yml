@@ -1,0 +1,12 @@
+name: inverse-cholesky-transform
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - pip
+  - jupyterlab
+  - ipykernel

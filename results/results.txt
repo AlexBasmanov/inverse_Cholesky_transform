@@ -1,0 +1,97 @@
+METHOD = "IC"   # "IC" | "NPBN"
+SITE = "DMJ"  # "DMJ" | "EFK"
+
+site = DMJ
+CLIM_N_MONTHS = 24
+CONSENSUS_SCALES = 0
+selected_scales = Pearson correlation
+corr_raw_perc_vs_ref = 0.3805
+corr_final_perc_vs_ref = 0.8109
+corr_improvement_ratio = 2.1309
+rmse_raw_perc_vs_ref = 34.7035
+rmse_final_perc_vs_ref = 19.4240
+rmse_improvement_ratio = 1.7866
+
+cells = 1699
+both = 241
+IC only = 105
+ref-based only = 144
+neither = 1209
+Dice = 0.6594
+Jaccard = 0.4918
+Precision = 0.6965
+Recall = 0.6260
+Accuracy = 0.8534
+
+METHOD = "IC"   # "IC" | "NPBN"
+SITE = "EFK"  # "DMJ" | "EFK"
+
+site = EFK
+CLIM_N_MONTHS = 24
+CONSENSUS_SCALES = 0
+selected_scales = Pearson correlation
+corr_raw_perc_vs_ref = 0.3759
+corr_final_perc_vs_ref = 0.6849
+corr_improvement_ratio = 1.8218
+rmse_raw_perc_vs_ref = 28.7873
+rmse_final_perc_vs_ref = 19.8791
+rmse_improvement_ratio = 1.4481
+
+cells = 3243
+both = 594
+IC only = 304
+ref-based only = 323
+neither = 2022
+Dice = 0.6545
+Jaccard = 0.4865
+Precision = 0.6615
+Recall = 0.6478
+Accuracy = 0.8067
+
+METHOD = "NPBN"   # "IC" | "NPBN"
+SITE = "EFK"  # "DMJ" | "EFK"
+
+site = EFK
+CLIM_N_MONTHS = 24
+NPBN_SAMPLE_SIZE = 10000
+corr_raw_perc_vs_ref = 0.3759
+corr_final_perc_vs_ref = 0.6702
+corr_improvement_ratio = 1.7828
+rmse_raw_perc_vs_ref = 28.7873
+rmse_final_perc_vs_ref = 19.3873
+rmse_improvement_ratio = 1.4849
+
+cells = 3243
+both = 555
+NPBN only = 294
+ref-based only = 362
+neither = 2032
+Dice = 0.6285
+Jaccard = 0.4583
+Precision = 0.6537
+Recall = 0.6052
+Accuracy = 0.7977
+
+METHOD = "NPBN"   # "IC" | "NPBN"
+SITE = "DMJ"  # "DMJ" | "EFK"
+
+site = DMJ
+CLIM_N_MONTHS = 24
+NPBN_SAMPLE_SIZE = 10000
+corr_raw_perc_vs_ref = 0.3805
+corr_final_perc_vs_ref = 0.6183
+corr_improvement_ratio = 1.6248
+rmse_raw_perc_vs_ref = 34.7035
+rmse_final_perc_vs_ref = 26.4401
+rmse_improvement_ratio = 1.3125
+
+cells = 1699
+both = 223
+NPBN only = 170
+ref-based only = 162
+neither = 1144
+Dice = 0.5733
+Jaccard = 0.4018
+Precision = 0.5674
+Recall = 0.5792
+Accuracy = 0.8046

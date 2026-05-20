@@ -1,0 +1,10 @@
+site=dmj
+defol_duration_years=8
+defol_max_reduction=-1.28
+defol_bridge_events=TRUE
+defol_series_end_event=TRUE
+obr_filter_perc=25
+obr_filter_min_series=3
+obr_filter_min_defol=1
+
+host_years=378 trees=17 NA_frac=0.3206 | nonhost_years=323 | overlap=323 (1675..1997) | corr(host_mean, nonhost)=0.523
