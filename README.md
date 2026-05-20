@@ -18,9 +18,6 @@ The corresponding Python scripts are stored in:
 
 # Launch in Binder
 
-Bootstrap:  
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AlexBasmanov/inverse_Cholesky_transform/HEAD?labpath=examples%2FBootstrap.ipynb)
-
 Real-data experiment:  
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AlexBasmanov/inverse_Cholesky_transform/HEAD?labpath=examples%2FReal.ipynb)
 
