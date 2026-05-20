@@ -41,3 +41,7 @@ pip install --no-deps FluctuationAnalysisTools
 **Start JupyterLab**
 
 jupyter lab
+
+# License
+
+This project is distributed under the MIT License. See `LICENSE` for details.
