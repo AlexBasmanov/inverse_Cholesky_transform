@@ -12,6 +12,18 @@ dependencies:
   - matplotlib>=3.7
   - r-base=4.4.3
   - rpy2=3.6.4
+  - r-dplr
+  - r-dplyr
+  - r-forcats
+  - r-ggplot2
+  - r-ggpubr
+  - r-magrittr
+  - r-purrr
+  - r-rlang
+  - r-tidyr
+  - r-glue
+  - r-tibble
+  - r-deriv
   - pip
   - pip:
       - py-banshee
