@@ -1,12 +1,19 @@
-name: inverse-cholesky-transform
+name: trwpy
 channels:
   - conda-forge
 dependencies:
-  - python=3.11
-  - numpy
-  - pandas
-  - matplotlib
-  - scipy
-  - pip
+  - python=3.11.13
   - jupyterlab
   - ipykernel
+  - numpy
+  - pandas
+  - scipy>=1.16
+  - scikit-learn
+  - matplotlib>=3.7
+  - r-base=4.4.3
+  - rpy2=3.6.4
+  - pip
+  - pip:
+      - py-banshee
+variables:
+  PYTHONUTF8: "1"
