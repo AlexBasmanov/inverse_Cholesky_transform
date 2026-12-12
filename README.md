@@ -61,7 +61,7 @@ By default, `SAVE_OUTPUTS = False` preserves the supplied NPZ files. Set this pa
 
 ## Binder
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AlexBasmanov/inverse_Cholesky_transform/main?urlpath=lab/tree/examples/ICD_Obs.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://2i2c.mybinder.org/v2/gh/AlexBasmanov/inverse_Cholesky_transform/main?urlpath=lab/tree/examples/ICD_Obs.ipynb)
 
 The Binder environment is defined in `binder/environment.yml`. The R package `dfoliatR` is installed automatically by `binder/postBuild`. All notebooks are accessible in `examples/` through the JupyterLab file browser.
 
